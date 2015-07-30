@@ -1,6 +1,6 @@
-Regular Restaurant Menu
+# Authentic Italian Cuisine - Available Daily Open to Close
 
-Authentic Italian Cuisine - Available Daily Open to Close
+## Appetizers
 
 ### Fried Calamari $11.95
 
@@ -10,33 +10,33 @@ Served with a side of Spicy Marinara Sauce.
 
 Shrimp Cocktail With A Tangy Cocktail Sauce
 
-### Gluten FreeFresh Clams $11.95
+### Fresh Clams $11.95
 
-Sauteed in a Red or White Garlic & Wine Sauce. *Red Wine Sauce is Gluten Free
+(Gluten Free) Sauteed in a Red or White Garlic & Wine Sauce. *Red Wine Sauce is Gluten Free
 
-### VegetarianHomestyle Italian Bread Sticks $5.95
+### Homestyle Italian Bread Sticks $5.95
 
-Made Fresh Daily - Served with Marinara Sauce
+(Vegetarian) Made Fresh Daily - Served with Marinara Sauce
 
 ### Sauteed Calamari $11.95
 
 Sauteed in a Fresh Garlic & Red or White Wine Sauce
 
-### VegetarianBruschetta $7.95
+### Bruschetta $7.95
 
-Crisp Bread Served with Fresh Tomatoes, Garlic, Onion, Basil, Romano Cheese & Vinaigrette Dressing
+(Vegetarian) Crisp Bread Served with Fresh Tomatoes, Garlic, Onion, Basil, Romano Cheese & Vinaigrette Dressing
 
-### Gluten FreeShrimp Bisque $10.95
+### Shrimp Bisque $10.95
 
-Shrimp & Fresh Spring Vegetables in a Light Red Cream Sauce.
+(Gluten Free) Shrimp & Fresh Spring Vegetables in a Light Red Cream Sauce.
 
-### __ __ __ Gluten FreeScungilli Fra Diavolo (Seasonal) $14.95
+### Scungilli Fra Diavolo (Seasonal) $14.95
 
-Scunguilli in a Spicy Red Sauce
+(Gluten Free) Scunguilli in a Spicy Red Sauce
 
-### Gluten FreeCaprese $9.95
+### Caprese $9.95
 
-Sliced Fresh Buffalo Mozzarella Cheese, Sliced Tomatoes, Onions, Capers, Romano Cheese, Vinegarette & Fresh Basil
+(Gluten Free) Sliced Fresh Buffalo Mozzarella Cheese, Sliced Tomatoes, Onions, Capers, Romano Cheese, Vinegarette & Fresh Basil
 
 ### Fried Zucchini $8.95
 
@@ -50,13 +50,13 @@ Breaded Mozzarella Cheese Deep Fried & Served with Marinara Sauce
 
 An Assortment Of Our Own Creations - Choose From Three Of The Following : Sausage Roll, Peppino Bread, Stromboli, Spinach Bread And Lina Rolls. Served With Meat Sauce or Marinara Sauce.
 
-### Gluten FreeFresh New Zealand OR Black East Coast Mussels $12.95
+### Fresh New Zealand OR Black East Coast Mussels $12.95
 
-Sauteed In A Fresh Garlic & Red Or White Wine Sauce - Served In A Bowl. *Red Wine Sauce is Gluten Free.
+(Gluten Free) Sauteed In A Fresh Garlic & Red Or White Wine Sauce - Served In A Bowl. *Red Wine Sauce is Gluten Free.
 
-### VegetarianMinestrone Soup $3.95
+### Minestrone Soup $3.95
 
-Italian Vegetable Soup with Pasta & Beans - Made Fresh Daily
+(Vegetarian) Italian Vegetable Soup with Pasta & Beans - Made Fresh Daily
 
 ### Pasta Fasul $7.95
 
@@ -64,37 +64,37 @@ Pasta And Beans In A Light Red Garlic Sauce (Prosciutto on Request).
 
 **With Chicken**: add - $2.00
 
-### VegetarianGreen Salad $3.95
+### Green Salad $3.95
 
-Mixed Greens, Red Onions & Sliced Black Olives.
+(Vegetarian) Mixed Greens, Red Onions & Sliced Black Olives.
 
-### Gluten FreeCobb Salad $10.95
+### Cobb Salad $10.95
 
-Chicken, Bacon, Red Onions, Hardboiled Eggs, Diced Tomatoes, Bleu Cheese Crumbles, Carrots And Avocado On Mixed Greens
+(Gluten Free) Chicken, Bacon, Red Onions, Hardboiled Eggs, Diced Tomatoes, Bleu Cheese Crumbles, Carrots And Avocado On Mixed Greens
 
-### Gluten FreeAntipasto $9.95
+### Antipasto $9.95
 
-Mixed Greens with Salami, Capicolla, Ham, Mortadella, Provolone Cheese, Red Onions, Black Olives, Tomatoes, Pepperonchinis & Roasted Peppers
+(Gluten Free) Mixed Greens with Salami, Capicolla, Ham, Mortadella, Provolone Cheese, Red Onions, Black Olives, Tomatoes, Pepperonchinis & Roasted Peppers
 
-### Gluten FreeSpinach & Shrimp Salad $10.95
+### Spinach & Shrimp Salad $10.95
 
-Diced Shrimp Served On A Bed Of Fresh Spinach Mixed With Olives, Diced Tomatoes, Sun-Dried Tomatoes And Red Onions In A Garlic Lemon Viegarette Dressing
+(Gluten Free) Diced Shrimp Served On A Bed Of Fresh Spinach Mixed With Olives, Diced Tomatoes, Sun-Dried Tomatoes And Red Onions In A Garlic Lemon Viegarette Dressing
 
 ### Sesame Chicken Italiano Salad $10.95
 
 Breaded Chicken Served On Mixed Greens, Tossed With Carrots, Crispy Wonton Noodles And Mandarin Oranges In A Sesame Dressing
 
-### Gluten FreeChicken Rustica Salad $10.95
+### Chicken Rustica Salad $10.95
 
-Fresh Roasted Chicken Breast topped with Oreganato Seasoned Breadcrumbs On A Bed Of Fresh Mixed Greens With Asparagus, Onions, Artichoke Hearts, Sundried Tomatoes, Diced Tomatoes, Fresh Buffalo Mozzarella Cheese, Roasted Bell Peppers, And Olives. *Order with no breading for Gluten Free
+(Gluten Free) Fresh Roasted Chicken Breast topped with Oreganato Seasoned Breadcrumbs On A Bed Of Fresh Mixed Greens With Asparagus, Onions, Artichoke Hearts, Sundried Tomatoes, Diced Tomatoes, Fresh Buffalo Mozzarella Cheese, Roasted Bell Peppers, And Olives. *Order with no breading for Gluten Free
 
 ### Roasted Salmon Salad $11.95
 
 Fresh Roasted Salmon topped with Oreganato Seasoned Bread Crumbs On A Bed Of Fresh Mixed Greens With Asparagus, Sundried Tomatoes, Diced Tomatoes, Fresh Buffalo Mozzarella Cheese, Roasted Bell Peppers, Olives, Onions & Artichoke Hearts
 
-### Gluten FreeAsparagus & Artichoke Salad $8.95
+### Asparagus & Artichoke Salad $8.95
 
-Fresh Asparagus Spears, Artichoke Hearts, Black Olives, Chopped Onion, And Fresh Tomatoes On A Bed Of Crisp Mixed Greens
+(Gluten Free) Fresh Asparagus Spears, Artichoke Hearts, Black Olives, Chopped Onion, And Fresh Tomatoes On A Bed Of Crisp Mixed Greens
 
 ### Cesar Salad $6.95
 
@@ -102,9 +102,9 @@ Fresh Romaine Tossed With Caesar Dressing, Mozzarella And Romano Cheese, And Top
 
 **With Chicken**: add - $3.00
 
-### Gluten FreeGrilled Halibut Salad $11.95
+### Grilled Halibut Salad $11.95
 
-Grilled Halibut On A Bed Of Mixed Greens With Asparagus, Sun-Dried Tomatoes, Buffalo Mozzarella Cheese, Roasted Bell Peppers And Olives
+(Gluten Free) Grilled Halibut On A Bed Of Mixed Greens With Asparagus, Sun-Dried Tomatoes, Buffalo Mozzarella Cheese, Roasted Bell Peppers And Olives
 
 **Dressings**  
 Ranch | Bleu Cheese | Creamy Italian | Vinegarette
@@ -127,17 +127,23 @@ Served with Meat Sauce or Marinara Sauce
 
 Pasta Choice - Spaghetti, Mostaccioli, Fettuccini, Linguini, Angel Hair or Rigatoni
 
-### VegetarianGarlic Bread $3.95
+### Garlic Bread $3.95
 
-### VegetarianBasket of French Fries $3.95
+(Vegetarian)
 
-### VegetarianGluten FreeSteamed Vegetables $3.95
+### Basket of French Fries $3.95
+
+(Vegetarian)
+
+### Steamed Vegetables $3.95
+
+(Vegetarian) (Gluten Free)
 
 (Meatballs Contain Breadcrumbs & Cheese. Sausage Contains Cheese.)
 
-Pasta / Sauces
+## Pasta / Sauces
 
-Choose your Pasta, then your sauce: Spaghetti, Mostaccioli, Fettuccini, Linguini, Angel hair or Rigatoni ***Add Soup or Salad for only $2.25 * Add our Ceasar Salad for only $2.95
+_Choose your Pasta, then your sauce: Spaghetti, Mostaccioli, Fettuccini, Linguini, Angel hair or Rigatoni ***Add Soup or Salad for only $2.25 * Add our Ceasar Salad for only $2.95_
 
 ### VegetarianAlfredo Sauce $13.95
 
