@@ -1,9 +1,18 @@
+<p align="center">
+  <b>© Peppino's Inc.</b><br>
+  <a href="http://www.peppinosonline.com/menu.html">Main Menu</a> |
+  <a href="http://www.peppinosonline.com/catering.html">Catering Menu</a> |
+  <a href="http://www.peppinosonline.com/locations.html">Locations</a>
+  <br><br>
+  <img src="https://dl.dropboxusercontent.com/u/200015521/Image%20URL%20Links/Peppino%3Bs%20Logo.png">
+</p>
 
-# Peppino's Lunch Specialty Menu
+#  Lunch Specials - Available Daily 11 am - 3 pm
 
-Lunch Specials - Available Daily 11 am - 3 pm
+_A Smaller Portion of our Most Popular Items at a Lower Price. If you are placing a Take Out order from the Lunch Special Menu please specify that you would like the lunch portion, otherwise you will receive the portion and price on our regular menu._
 
-A Smaller Portion of our Most Popular Items at a Lower Price. If you are placing a Take Out order from the Lunch Special Menu please specify that you would like the lunch portion, otherwise you will receive the portion and price on our regular menu.
+<br>
+
 
 ### Grilled Halibut Salad $9.95
 
@@ -160,3 +169,14 @@ Fresh Clams, Mussels, Halibut, Jumbo Shrimp, Calamari, And Crab Sauteed In A Del
 ### Fettuccini Superiore $12.95
 
 Diced Jumbo Shrimp And Garlic Sauteed In A Red Or White Cream Sauce Over Fettuccini
+
+***
+
+<p align="center">
+  <b>© Peppino's Inc.</b><br>
+  <a href="http://www.peppinosonline.com/menu.html">Main Menu</a> |
+  <a href="http://www.peppinosonline.com/catering.html">Catering Menu</a> |
+  <a href="http://www.peppinosonline.com/locations.html">Locations</a>
+  <br><br>
+  <img src="https://dl.dropboxusercontent.com/u/200015521/Image%20URL%20Links/Peppino%3Bs%20Logo.png">
+</p>
