@@ -4,6 +4,7 @@ _A Smaller Portion of our Most Popular Items at a Lower Price. If you are placin
 
 <br>
 
+## Salads
 
 ### Grilled Halibut Salad $9.95
 
@@ -21,7 +22,7 @@ Fresh Roasted Chicken Breast topped with Oreganato Seasoned Breadcrumbs On A Bed
 
 Chicken, Bacon, Red Onions, Hardboiled Eggs, Diced Tomatoes, Bleu Cheese Crumbles, Carrots And Avocado On Mixed Greens
 
-Soup, Salad & Our Own Creation Combos
+## Soup, Salad & Our Own Creation Combos
 
 ### Soup & Salad $6.75
 
@@ -35,9 +36,8 @@ Minestrone Soup & your Choice of a Green Salad (with cheese add .50) or a Ceasar
 
 1 Sausage Roll served with Meat or Marinara Sauce & Minestrone Soup OR your Choice of a Green Salad (with cheese add .50) or a Ceasar Salad (add 1.00)
 
-Casseroles
-
-Baked with Meat Sauce or Marinara Sauce & Topped with Mozzarella Cheese
+## Casseroles
+_Baked with Meat Sauce or Marinara Sauce & Topped with Mozzarella Cheese_
 
 ### Baked Cheese Tortelini $8.95
 
@@ -67,9 +67,8 @@ Fresh Pasta Stuffed With Meat, Minced Spinach and Three Types Of Cheese
 
 Fresh Pasta Stuffed With Three Types Of Cheese
 
-Pasta
-
-Choose your Pasta, then your Sauce. Spaghetti, Mostaccioli, Fettuccini, Linguini, Angel Hair or Rigatoni.
+## Pasta
+_Choose your Pasta, then your Sauce. Spaghetti, Mostaccioli, Fettuccini, Linguini, Angel Hair or Rigatoni._
 
 ### Clam Sauce $8.95
 
@@ -101,6 +100,8 @@ Just Like Mama's!
 
 (Whole Wheat & Gluten Free Pasta available for an additional charge. Ask your Server for details.)
 
+## Chicken
+
 ### Chicken Marsala $12.95
 
 Breast Of Chicken Sauteed with Mushrooms & Onions In A Marsala Wine Sauce - Served With a Side of Spaghetti With Meat Sauce
@@ -121,6 +122,8 @@ Breast Of Chicken Sauteed With Mushrooms, Onions, Bacon, And Black Olives In A M
 
 Fried Breast Of Chicken Layered And Baked With Meat Sauce And Mozzarella Cheese - Served With Spaghetti With Meat Sauce
 
+## Veal
+
 ### Veal Parmigiana $14.95
 
 Breaded Fried Veal Baked With Meat Sauce And Mozzarella Cheese Served With Spaghetti with Meat Sauce
@@ -136,6 +139,8 @@ Veal, Mushrooms & Onions Sauteed In A Marsala Wine Sauce - Served with a Side Di
 ### Veal Picatta $14.95
 
 Veal Sauteed in a White Wine, Fresh Garlic, Onion, Lemon And Caper Sauce (Mushrooms And Olives on Request) - Served with a Side Dish of Spaghetti with Meat Sauce
+
+## Seafood
 
 ### Fresh Calamari $12.95
 
