@@ -1,1 +1,1 @@
-Welcome to the Peppinos wiki!
+Welcome to the Peppinos Menu wiki!
