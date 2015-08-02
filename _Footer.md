@@ -1,5 +1,5 @@
 <p align="center">
-  <b>© Peppino's Inc.</b><br>
+  <b>© Peppino's Menu's</b><br>
   <a href="http://www.peppinosonline.com/menu.html">Main Menu</a> |
   <a href="http://www.peppinosonline.com/catering.html">Catering Menu</a> |
   <a href="http://www.peppinosonline.com/locations.html">Locations</a>
