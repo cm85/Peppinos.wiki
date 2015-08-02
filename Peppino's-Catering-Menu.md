@@ -602,7 +602,7 @@
 
 ### Shrimp, Clams And Scunquilli Fra Diavolo
 
-~~Seasonal~~
+_Seasonal_
 
 -   Half Tray - $115.00
 
