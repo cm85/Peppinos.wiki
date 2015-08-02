@@ -1,5 +1,6 @@
 # **Peppino's Pick Up Party Trays** 
 
+
 ## **Appetizers**
 
 *SERVES APPROX: Half Tray 8 people; Full Tray 15 people*
@@ -68,6 +69,7 @@
 
 -   Large - $115.00
 
+
 ## **Salads**
 
 *Dressings Included: Creamy Italian, Oil & Vinegar \*\*\* SERVES APPROX: Half Tray 8 people; Full Tray 15 people*
@@ -119,6 +121,7 @@
 <!-- -->
 
 -   Full Tray - $90.00
+
 
 ## **Pasta / Sauces**
 
@@ -195,6 +198,7 @@
 <!-- -->
 
 -   Full Tray - $100.00
+
 
 ## **Casseroles**
 
@@ -280,6 +284,7 @@
 
 -   Full Tray - $90.00
 
+
 ## **Chicken**
 
 *Half Trays & Full Trays of Chicken items do not include pasta. SERVES APPROX: Half Tray 8 people; Full Tray 15 people*
@@ -347,6 +352,7 @@
 <!-- -->
 
 -   Full Tray - $130.00
+
 
 ## **Veal**
 
@@ -432,6 +438,7 @@
 
 -   Full Tray - $150.00
 
+
 ## **Specialties**
 
 *SERVES APPROX: Half Tray 8 people; Full Tray 15 people*
@@ -507,6 +514,7 @@
 <!-- -->
 
 -   Full Tray - $130.00
+
 
 ## **Seafood**
 
@@ -618,6 +626,7 @@ _Seasonal_
 
 -   Full Tray - $230.00
 
+
 ## **Sides**
 
 *Quart of Homemade Sauce*
@@ -637,5 +646,3 @@ _Seasonal_
 ### Clam Sauce, Pesto & Marsala Sauce
 
 -   $13.00
-
-***
