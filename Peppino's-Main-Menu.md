@@ -53,6 +53,10 @@ An Assortment Of Our Own Creations - Choose From Three Of The Following : Sausag
 
 (Gluten Free) Sauteed In A Fresh Garlic & Red Or White Wine Sauce - Served In A Bowl. *Red Wine Sauce is Gluten Free.
 
+## Soup and Salads
+**Dressings**  
+Ranch | Bleu Cheese | Creamy Italian | Vinegarette
+
 ### Minestrone Soup $3.95
 
 (Vegetarian) Italian Vegetable Soup with Pasta & Beans - Made Fresh Daily
@@ -105,8 +109,8 @@ Fresh Roasted Salmon topped with Oreganato Seasoned Bread Crumbs On A Bed Of Fre
 
 (Gluten Free) Grilled Halibut On A Bed Of Mixed Greens With Asparagus, Sun-Dried Tomatoes, Buffalo Mozzarella Cheese, Roasted Bell Peppers And Olives
 
-**Dressings**  
-Ranch | Bleu Cheese | Creamy Italian | Vinegarette
+
+## Pasta and Sauces
 
 ### Two Meatballs $4.95
 
