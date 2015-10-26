@@ -148,33 +148,33 @@ Pasta Choice - Spaghetti, Mostaccioli, Fettuccini, Linguini, Angel Hair or Rigat
 
 _Choose your Pasta, then your sauce: Spaghetti, Mostaccioli, Fettuccini, Linguini, Angel hair or Rigatoni ***Add Soup or Salad for only $2.25 * Add our Ceasar Salad for only $2.95_
 
-### VegetarianAlfredo Sauce $13.95
+### Alfredo Sauce $13.95
 
-![Alfredo Sauce][8] Cream, Butter & Romano Cheese
+![Alfredo Sauce][8] (Vegetarian) Cream, Butter & Romano Cheese
 
 ### Meat Sauce $9.95
 
 Just Like Mama's!
 
-### VegetarianMarinara Sauce $9.95
+### Marinara Sauce $9.95
 
-Our Famous Meatless Sauce
+(Vegetarian) Our Famous Meatless Sauce
 
-### VegetarianAlla Pesto $10.95
+### Alla Pesto $10.95
 
-![Pesto][9]The Fresh Taste Of Basil, Garlic, And Olive Oil With A Splash Of Cream And Romano Cheese
+![Pesto][9] (Vegetarian) The Fresh Taste Of Basil, Garlic, And Olive Oil With A Splash Of Cream And Romano Cheese
 
-### VegetarianMushroom Marinara Sauce $10.95
+### Mushroom Marinara Sauce $10.95
 
-Marinara Sauce With Fresh Sauteed Mushrooms - Delizioso!
+(Vegetarian) Marinara Sauce With Fresh Sauteed Mushrooms - Delizioso!
 
-### __ __ __ VegetarianFra Diavolo Sauce $10.95
+### Fra Diavolo Sauce $10.95
 
-Marinara Sauce, Garlic, Basil, And Spicy Red Pepper - If You Like It Hot!
+(Spicy) (Vegetarian) Marinara Sauce, Garlic, Basil, And Spicy Red Pepper - If You Like It Hot!
 
-### VegetarianPrimavera $10.95
+### Primavera $10.95
 
-Fresh Spring Vegetables Sauteed In A Red Or White Wine Sauce Or A Red Or White Cream Sauce
+(Vegetarian) Fresh Spring Vegetables Sauteed In A Red Or White Wine Sauce Or A Red Or White Cream Sauce
 
 ### Clam Sauce $12.95
 
@@ -188,13 +188,13 @@ Our Homemade Meatballs Served With Meat Or Marinara Sauce
 
 Served With Meat Or Marinara Sauce
 
-### VegetarianGarlic & Olive Oil $10.95
+### Garlic & Olive Oil $10.95
 
-![Garlic Olive Oil][10]Prepared With Fresh Garlic And Olive Oil Tossed With Fresh Chopped Tomatoes And Romano Cheese
+![Garlic Olive Oil][10] (Vegetarian) Prepared With Fresh Garlic And Olive Oil Tossed With Fresh Chopped Tomatoes And Romano Cheese
 
-### VegetarianPomodoro $11.95
+### Pomodoro $11.95
 
-Pear Tomatoes in Juice, Olive Oil, Onions, Fresh Garlic & Fresh Basil
+(Vegetarian) Pear Tomatoes in Juice, Olive Oil, Onions, Fresh Garlic & Fresh Basil
 
 (Gluten Free & Whole Wheat Pasta Available. Ask your Server for Details.)
 
