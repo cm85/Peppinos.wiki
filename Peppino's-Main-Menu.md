@@ -110,7 +110,7 @@ Fresh Roasted Salmon topped with Oreganato Seasoned Bread Crumbs On A Bed Of Fre
 (Gluten Free) Grilled Halibut On A Bed Of Mixed Greens With Asparagus, Sun-Dried Tomatoes, Buffalo Mozzarella Cheese, Roasted Bell Peppers And Olives
 
 
-## Pasta and Sauces
+## Side Orders
 
 ### Two Meatballs $4.95
 
