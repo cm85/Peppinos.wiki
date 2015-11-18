@@ -198,7 +198,7 @@ Served With Meat Or Marinara Sauce
 
 (Gluten Free & Whole Wheat Pasta Available. Ask your Server for Details.)
 
-Tortellini
+## Tortellini
 
 Add Soup or Salad for only $2.25 * Add our Ceasar Salad for only $2.95
 
@@ -228,7 +228,7 @@ Chicken Tenders Sauteed With Fresh Garlic & Onions in a Red Marsala Sauce with R
 
 ### Sausage Ferrenzano $15.95
 
-Sliced Sausage Sauteed with Fresh Garlic & Onions in a Red Marsala Sauce with Romano And Mozzarella Cheese
+![Sausage Ferranzano][11] Sliced Sausage Sauteed with Fresh Garlic & Onions in a Red Marsala Sauce with Romano And Mozzarella Cheese
 
 ### Shrimp Ferrenzano $17.95
 
@@ -244,7 +244,7 @@ Cream, Butter, Romano Cheese, Prosciutto, Peas, Egg, Garlic & Onion
 
 ### Pasta Toscana $11.95
 
-Sauteed Capicolla & Onions with Romano Cheese in a Light Red Creamy Marsala Sauce - Served over Fettuccini
+![Pasta Toscana][12] Sauteed Capicolla & Onions with Romano Cheese in a Light Red Creamy Marsala Sauce - Served over Fettuccini
 
 ### VegetarianFettuccini Della Casa $13.95
 
@@ -266,7 +266,7 @@ Baked With Mozzarella Cheese In A Red Sauce Or A Marsala Wine Sauce - Served Wit
 
 ### Fried Sausage & Peppers $14.95
 
-Sauteed In A Red Sauce Or A Marsala Wine Sauce - Served With Spaghetti With Meat Sauce
+![Fried Sausage][13] Sauteed In A Red Sauce Or A Marsala Wine Sauce - Served With Spaghetti With Meat Sauce
 
 ### Half & Half $12.95
 
