@@ -1,6 +1,6 @@
-# Authentic Italian Cuisine - Available Daily Open to Close
+## Peppino's Menu - Available Daily Open to Close
 
-## Appetizers
+# Appetizers
 
 ### Fried Calamari $11.95
 
@@ -53,7 +53,7 @@ An Assortment Of Our Own Creations - Choose From Three Of The Following : Sausag
 
 (Gluten Free) Sauteed In A Fresh Garlic & Red Or White Wine Sauce - Served In A Bowl. *Red Wine Sauce is Gluten Free.
 
-## Soup and Salads
+# Soup and Salads
 **Dressings**  
 Ranch | Bleu Cheese | Creamy Italian | Vinegarette
 
@@ -110,7 +110,7 @@ Fresh Roasted Salmon topped with Oreganato Seasoned Bread Crumbs On A Bed Of Fre
 (Gluten Free) Grilled Halibut On A Bed Of Mixed Greens With Asparagus, Sun-Dried Tomatoes, Buffalo Mozzarella Cheese, Roasted Bell Peppers And Olives
 
 
-## Side Orders
+# Side Orders
 
 ### Two Meatballs $4.95
 
@@ -144,7 +144,7 @@ Pasta Choice - Spaghetti, Mostaccioli, Fettuccini, Linguini, Angel Hair or Rigat
 
 (Meatballs Contain Breadcrumbs & Cheese. Sausage Contains Cheese.)
 
-## Pasta / Sauces
+# Pasta / Sauces
 
 _Choose your Pasta, then your sauce: Spaghetti, Mostaccioli, Fettuccini, Linguini, Angel hair or Rigatoni ***Add Soup or Salad for only $2.25 * Add our Ceasar Salad for only $2.95_
 
@@ -198,7 +198,7 @@ Served With Meat Or Marinara Sauce
 
 (Gluten Free & Whole Wheat Pasta Available. Ask your Server for Details.)
 
-## Tortellini
+# Tortellini
 
 Add Soup or Salad for only $2.25 * Add our Ceasar Salad for only $2.95
 
@@ -234,7 +234,7 @@ Chicken Tenders Sauteed With Fresh Garlic & Onions in a Red Marsala Sauce with R
 
 Diced Shrimp Sauteed with Fresh Garlic & Onions in a Red Marsala Sauce with Romano And Mozzarella Cheese
 
-Specialty Items
+# Specialty Items
 
 Add our House Salad or Soup for Only $2.95 * Add our Caesar Salad for only $2.95
 
@@ -284,7 +284,7 @@ Fresh Garlic, Basil & Romano Cheese in a Fresh Tomato Sauce with a splash of Whi
 
 ### Al Rapini $11.95
 
-Italian Broccoli (Has a Strong & Slightly Bitter Flavor), Salami, Chopped Roma Tomatoes And Romano Cheese In A Garlic & White Wine Sauce. Add Chicken For An Additional Charge.
+![Ala Rapini][14] Italian Broccoli (Has a Strong & Slightly Bitter Flavor), Salami, Chopped Roma Tomatoes And Romano Cheese In A Garlic & White Wine Sauce. Add Chicken For An Additional Charge.
 
 **With Chicken**: add - $4.00
 
@@ -300,7 +300,7 @@ Diced Eggplant, Buffalo Mozzarella Fresh Basil & Romano Cheese In A Fresh Garlic
 
 Black Olives, Fresh Basil, Capers, a hint of Anchovy & Romano Cheese in a Fresh Garlic & Tomato Sauce with a Splash of Marsala Wine
 
-Casseroles
+# Casseroles
 
 All Casseroles Baked with Meat Sauce or Marinara Sauce & Mozzarella Cheese ***Add Soup or Salad for only $2.25 * Add our Ceasar Salad for only $2.95
 
@@ -314,7 +314,7 @@ Fresh Pasta Stuffed With Three Types Of Cheese
 
 ### Canneloni $10.95
 
-Fresh Pasta Stuffed With Meat, Minced Spinach and Three Types Of Cheese
+![Cannelloni][15] Fresh Pasta Stuffed With Meat, Minced Spinach and Three Types Of Cheese
 
 ### Eggplant Rollantini $11.95
 
@@ -326,13 +326,14 @@ Jumbo Shells Stuffed With Ricotta & Mozzarella Cheese
 
 ### Baked Ziti or Rigatoni $10.95
 
+![Baked Ziti][16]
 Tossed And Baked With Meat Or Marinara Sauce With Three Types Of Cheese
 
 ### VegetarianEggplant Parmesean $11.95
 
 Fried Eggplant Layered And Baked With Sauce, Romano, And Mozzarella Cheese - Served With A Side Dish Of Spaghetti With Meat or Marinara Sauce
 
-Ravioli
+# Ravioli
 
 Prepared Traditionally or Baked ***Add Soup or Salad for only $2.25 * Add our Ceasar Salad for only $2.95
 
@@ -342,9 +343,9 @@ Meat, Cheese or Mixed - Topped With Meat Or Marinara Sauce
 
 ### Baked Ravioli $12.95
 
-Meat, Cheese or Mixed - Topped with Mozzarella Cheese & Baked with Meat or Marinara Sauce
+![Baked Ravioli][17] Meat, Cheese or Mixed - Topped with Mozzarella Cheese & Baked with Meat or Marinara Sauce
 
-Chicken
+# Chicken
 
 Fresh, Boneless & Skinless. Add our House Salad or Soup for only $2.25 or our Caesar Salad for only $2.95
 
@@ -354,7 +355,7 @@ Chicken Tenders Sauteed with Cream, Butter & Romano Cheese - Served over Fettucc
 
 ### Chicken Parmigiana $16.95
 
-Fried Breast Of Chicken Layered And Baked With Meat Sauce And Mozzarella Cheese - Served With Spaghetti With Meat Sauce
+![Chicken Parmigiana][18] Fried Breast Of Chicken Layered And Baked With Meat Sauce And Mozzarella Cheese - Served With Spaghetti With Meat Sauce
 
 ### Chicken Alla Peppino $15.95
 
@@ -362,7 +363,7 @@ Chicken Tenders Sauteed With Fresh Garlic In A Red Or White Wine Sauce - Served 
 
 ### Chicken Marsala $15.95
 
-Breast Of Chicken Sauteed with Mushrooms & Onions In A Marsala Wine Sauce - Served With a Side of Spaghetti With Meat Sauce
+![Chicken Marsala][19] Breast Of Chicken Sauteed with Mushrooms & Onions In A Marsala Wine Sauce - Served With a Side of Spaghetti With Meat Sauce
 
 ### Chicken Sorrentino $16.95
 
@@ -382,13 +383,13 @@ Breast Of Chicken Sauteed In A White Wine Sauce with Fresh Garlic, Lemon And Cap
 
 ### Chicken Primavera $15.95
 
-Chicken Tenders Sauteed With Fresh Spring Vegetables In A Red Or White Wine Sauce Or A Red Or White Cream Sauce - Served Over Fettuccini
+![Chicken Primavera][20] Chicken Tenders Sauteed With Fresh Spring Vegetables In A Red Or White Wine Sauce Or A Red Or White Cream Sauce - Served Over Fettuccini
 
 ### Chicken Pizzaiola $15.95
 
 Breast of Chicken Sauteed in a Fresh Garlic Tomato Sauce with Fresh Basil & Romano Cheese (Fresh Mushrooms & Olives on Request) - Served over Spaghetti
 
-Steak
+# Steak
 
 Rare - Red * Medium Rare - Pink with Red * Medium - Pink * Medium Well - Very Little Pink * Well Done - No Pink ***Add Soup or Salad for only $2.25 * Add our Ceasar Salad for only $2.95
 
@@ -398,31 +399,31 @@ Rare - Red * Medium Rare - Pink with Red * Medium - Pink * Medium Well - Very Li
 
 ### Rib Eye Florentine $22.95
 
-12 oz Rib Eye Steak Grilled, Seasoned & Topped with Grilled Onions, Mushrooms & Melted Bleu Cheese Crumbles. Served with Creamed Spinach on top of Rigatoni.
+![Rib Eye Florentine][21] 12 oz Rib Eye Steak Grilled, Seasoned & Topped with Grilled Onions, Mushrooms & Melted Bleu Cheese Crumbles. Served with Creamed Spinach on top of Rigatoni.
 
 ### Rib Eye Marsala $22.95
 
 12 Oz Rib Eye Steak Grilled And Seasoned. Served With Rigatoni With Asparagus, Mushrooms And Onions In A Marsala Wine Sauce
 
-Lamb
+# Lamb
 
 Add Soup or Salad for only $2.25 * Add our Ceasar Salad for only $2.95
 
 ### Lamb Chop Classico $19.95
 
-Three Lamb Chops, Jumbo Mushroom Caps, Artichoke Hearts, Asparagus And A Roma Tomato Sauteed In A Chianti Wine Sauce. Served Over Rigatoni
+![Lanb Chop Classico][22] Three Lamb Chops, Jumbo Mushroom Caps, Artichoke Hearts, Asparagus And A Roma Tomato Sauteed In A Chianti Wine Sauce. Served Over Rigatoni
 
 ### Lamb Chop Natural $19.95
 
 Three Lamb Chops, Jumbo Mushroom Caps, Artichoke Hearts, Asparagus And A Roma Tomato Sauteed In A Brown Natural Sauce. Served Over Rigatoni
 
-Veal
+# Veal
 
 Milk Fed Veal Medallions ***Add Soup or Salad for only $2.25 * Add our Ceasar Salad for only $2.95
 
 ### Veal Parmigiana $17.95
 
-Breaded Fried Veal Baked With Meat Sauce And Mozzarella Cheese Served With Spaghetti with Meat Sauce
+![Veal Parmigiana][23] Breaded Fried Veal Baked With Meat Sauce And Mozzarella Cheese Served With Spaghetti with Meat Sauce
 
 ### Veal Piccata $17.95
 
@@ -450,11 +451,11 @@ Veal Medallions Sauteed in a Fresh Garlic Tomato Sauce with Fresh Basil & Romano
 
 ### Veal Chop Marsala $21.95
 
-Veal Chop, Jumbo Mushroom Caps, Fresh Artichoke Hearts, Asparagus rolled in Prosciutto and a Roma Tomato Sauteed In A Marsala Wine Sauce - Served With a Side Dish of Fettuccine Alfredo
+![Veal Chop Marsala][24] Veal Chop, Jumbo Mushroom Caps, Fresh Artichoke Hearts, Asparagus rolled in Prosciutto and a Roma Tomato Sauteed In A Marsala Wine Sauce - Served With a Side Dish of Fettuccine Alfredo
 
 (Any Change of Sauce of Accompanying Side may Result in an Additional Charge.)
 
-Seafood
+# Seafood
 
 Add Soup or Salad for only $2.25 * Add our Ceasar Salad for only $2.95
 
@@ -464,11 +465,11 @@ Sauteed In Red Or White Wine Sauce, With Fresh Garlic, Seasoned And Served Over 
 
 ### Cioppino $21.95
 
-Fresh Clams, Mussels, Halibut, Jumbo Shrimp, And Crab Served in a Fresh Garlic & Red Wine Sauce, Seasoned & Served in a Bowl - Served With A Side Dish Of Spaghetti With Marinara Sauce
+![Cioppino][25] Fresh Clams, Mussels, Halibut, Jumbo Shrimp, And Crab Served in a Fresh Garlic & Red Wine Sauce, Seasoned & Served in a Bowl - Served With A Side Dish Of Spaghetti With Marinara Sauce
 
 ### Linguine & Shrimp $19.95
 
-Jumbo Shrimp Sauteed In A Red Or White Wine Sauce With Fresh Garlic, Seasoned And Served Over Linguini
+![Linguini Jumbo Shrimp][26] Jumbo Shrimp Sauteed In A Red Or White Wine Sauce With Fresh Garlic, Seasoned And Served Over Linguini
 
 ### Fresh Mussels & Calamari $19.95
 
@@ -480,7 +481,7 @@ Jumbo Shrimp Sauteed In A Wine Sauce With Fresh Garlic, Seasoned To Perfection -
 
 ### Breaded Shrimp Parmigiana $20.95
 
-Jumbo Shrimp Breaded & Deep Fried Then Sauteed In A Marinara Sauce And Served Over Linguini With Melted Mozzarella Cheese
+![Breaded Shrimp Parmasean][27] Jumbo Shrimp Breaded & Deep Fried Then Sauteed In A Marinara Sauce And Served Over Linguini With Melted Mozzarella Cheese
 
 ### Fresh Halibut $18.95
 
@@ -516,11 +517,11 @@ Halibut, Shrimp, Scallops & Salmon In A Fresh Garlic, Basil & Tomato Sauce with 
 
 ### Pescatore $21.95
 
-Fresh Clams, Mussels, Halibut, Jumbo Shrimp, Calamari, And Crab Sauteed In A Delicious Fresh Garlic And Red Or White Wine Sauce - Served Over Linguini
+![Pescatore][28] Fresh Clams, Mussels, Halibut, Jumbo Shrimp, Calamari, And Crab Sauteed In A Delicious Fresh Garlic And Red Or White Wine Sauce - Served Over Linguini
 
 ### Roasted Salmon Primavera $20.95
 
-Roasted Salmon Topped with Oreganato Seasoned Bread Crumbs, Fresh Clams And Spring Vegetables Sauteed With Fresh Garlic And White Wine In A Chunky Tomato Sauce And Served Over Linguini
+![Roasted Salmon Primavera][29] Roasted Salmon Topped with Oreganato Seasoned Bread Crumbs, Fresh Clams And Spring Vegetables Sauteed With Fresh Garlic And White Wine In A Chunky Tomato Sauce And Served Over Linguini
 
 ### Fettuccini Superiore $16.95
 
@@ -530,7 +531,7 @@ Diced Jumbo Shrimp And Garlic Sauteed In A Red Or White Cream Sauce Over Fettucc
 
 Diced Shrimp, Baby Clams & Fresh Garlic Sauteed In A Red Or White Cream Sauce Served Over Linguini
 
-Sandwiches
+# Sandwiches
 
 All Sandwiches Served with Pepperoncinis on Request
 
@@ -598,7 +599,7 @@ Prepared with Lettuce, Tomato, Onions & Vinegarette Dressing (Mayonnaise & Musta
 
 Prepared with Lettuce, Tomato, Onions & Vinegarette Dressing (Mayonnaise & Mustard on Request)
 
-Our Own Creation
+# Our Own Creation
 
 Brushed with Garlic Butter & Sprinkled with Romano Cheese
 
@@ -626,7 +627,7 @@ Sausage And Mozzarella Cheese Rolled In Fresh Dough - Served with Meat Sauce
 
 Garlic Butter, Romano Cheese, Mozzarella Cheese, And Fresh Sauteed Spinach Rolled in Fresh Dough - Served with Marinara Sauce
 
-Calzoni
+# Calzoni
 
 Fresh Dough Stuffed with Three Types of Cheese & one of the Toppings listed below - Served with Meat or Marinara Sauce
 
@@ -638,7 +639,7 @@ Small - $8.95Medium - $10.95Large - $13.95
 
 **Calzoni & Pizza Toppings**: Green Peppers | Eggplant | Ham | Mushrooms | Canadian Bacon | Pepperoni | Onions | Spinach | Anchovies | Italian Sausage | Jalapenos | Salami | Pineapple | Pineapple | Fresh Garlic | Olives | Homestyle Meatball | Tomatoes | Fresh Basil
 
-Pizza Neapolitana
+# Pizza Neapolitana
 
 Thin Round Hand Tossed Pizza
 
@@ -656,7 +657,7 @@ Thin Round Hand Tossed Pizza
 
 (The Works - Pepperoni, Italian Sausage, Green Peppers, Onions, Olives & Mushrooms (Anchovies on Request) *** Vegetarian - Onions, Green Peppers, Olives, Mushrooms & Tomatoes)
 
-Pizza Siciliana
+# Pizza Siciliana
 
 Thick Crust 16x16 Pan Pizza
 
@@ -670,7 +671,7 @@ Thick Crust 16x16 Pan Pizza
 
 (The Works - Pepperoni, Italian Sausage, Green Peppers, Onions, Olives & Mushrooms (Anchovies on Request) *** Vegetarian - Onions, Green Peppers, Olives, Mushrooms & Tomatoes)
 
-Antonetta's Gourmet Pizzas
+# Antonetta's Gourmet Pizzas
 
 Hand Tossed
 
