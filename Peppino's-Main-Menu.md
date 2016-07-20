@@ -832,8 +832,6 @@ Liter       5.50  |
 
 [© Peppino's Inc.][36]
 
-cm85 01:25, July 19, 2015
-
 
 [1]: http://vignette2.wikia.nocookie.net/peppinos-italian-family-restaurants/images/4/4c/Shrimp_Cocktail.jpg/revision/latest/scale-to-width-down/120?cb=20150725053430
 [2]: http://vignette1.wikia.nocookie.net/peppinos-italian-family-restaurants/images/9/92/Italian-Breadsticks.jpg/revision/latest/scale-to-width-down/180?cb=20150722072825
