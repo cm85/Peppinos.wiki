@@ -495,17 +495,17 @@ Squid Tubes & Tentacles Sauteed In A Red Or White Wine Sauce With Fresh Garlic, 
 
 Jumbo Shrimp Baked in a White Wine Sauce with Fresh Garlic & Capers. Served With A Side Dish Of Spaghetti With Marinara Sauce. You'll Love It!
 
-### __ __ __ Baked Shrimp Fra Diavolo $20.95
+### Baked Shrimp Fra Diavolo $20.95
 
-Jumbo Shrimp Sauteed In A Spicy Red Wine Sauce, Then Baked With Mozzarella Cheese - Served With A Side Of Spaghetti With Marinara Sauce
+(Spicy) Jumbo Shrimp Sauteed In A Spicy Red Wine Sauce, Then Baked With Mozzarella Cheese - Served With A Side Of Spaghetti With Marinara Sauce
 
 ### Fresh Jumbo Scallops $18.95
 
 Sauteed In A Red Or White Wine Sauce, With Fresh Garlic, Seasoned And Served Over Linguini
 
-### __ __ __ Jumbo Shrimp, Fresh Clams & Scungilli Fra Diavolo (Seasonal) $20.95
+### Jumbo Shrimp, Fresh Clams & Scungilli Fra Diavolo (Seasonal) $20.95
 
-Sauteed In A Red Wine Spicy Marinara Sauce And Served Over Rigatoni
+(Spicy) Sautéed In A Red Wine Spicy Marinara Sauce And Served Over Rigatoni
 
 ### Lobster, Shrimp & Veal Piccata $21.95
 
@@ -607,11 +607,11 @@ Brushed with Garlic Butter & Sprinkled with Romano Cheese
 
 Pepperoni, Ham, Salami, Sauteed Green Peppers, Onions, American Cheese, And Mozzarella Cheese Rolled in Fresh Dough - Served with Meat Sauce
 
-### VegetarianLina Rolls
+### Lina Rolls
 
-Mozzarella Cheese, Romano Cheese, Spinach, And Eggplant Rolled in Fresh Dough - Served with Marinara Sauce
+(Vegetarian) Mozzarella Cheese, Romano Cheese, Spinach, And Eggplant Rolled in Fresh Dough - Served with Marinara Sauce
 
-1/2 Order - 2 Rolls - $4.95Full Order - 4 Rolls - $9.95
+1/2 Order - 2 Rolls - $4.95 Full Order - 4 Rolls - $9.95
 
 ### Peppino Bread $7.95
 
@@ -621,11 +621,11 @@ Pepperoni And Mozzarella Cheese Rolled In Fresh Dough - Served with Meat Sauce
 
 Sausage And Mozzarella Cheese Rolled In Fresh Dough - Served with Meat Sauce
 
-1/2 Order - 1 Piece - $3.95Full Order - 2 Pieces - $7.95
+1/2 Order - 1 Piece - $3.95 Full Order - 2 Pieces - $7.95
 
-### VegetarianSpinach Bread $6.95
+### Spinach Bread $6.95
 
-Garlic Butter, Romano Cheese, Mozzarella Cheese, And Fresh Sauteed Spinach Rolled in Fresh Dough - Served with Marinara Sauce
+(Vegetarian) Garlic Butter, Romano Cheese, Mozzarella Cheese, And Fresh Sauteed Spinach Rolled in Fresh Dough - Served with Marinara Sauce
 
 # Calzoni
 
@@ -635,7 +635,7 @@ Fresh Dough Stuffed with Three Types of Cheese & one of the Toppings listed belo
 
 Please Choose One Topping - additional charge for each additional topping.
 
-Small - $8.95Medium - $10.95Large - $13.95
+Small - $8.95 Medium - $10.95 Large - $13.95
 
 **Calzoni & Pizza Toppings**: Green Peppers | Eggplant | Ham | Mushrooms | Canadian Bacon | Pepperoni | Onions | Spinach | Anchovies | Italian Sausage | Jalapenos | Salami | Pineapple | Pineapple | Fresh Garlic | Olives | Homestyle Meatball | Tomatoes | Fresh Basil
 
@@ -643,17 +643,17 @@ Small - $8.95Medium - $10.95Large - $13.95
 
 Thin Round Hand Tossed Pizza
 
-1 Item - $6.952 Items - $7.453 Items - $7.95Works or Vegetarian - $8.45Extra Cheese - $0.95
+1 Item - $6.95 2 Items - $7.45 3 Items - $7.95 Works or Vegetarian - $8.45 Extra Cheese - $0.95
 
-1 Item - $9.452 Items - $9.953 Items - $10.45Works or Vegetarian - $10.95Extra Cheese - $1.45
+1 Item - $9.45 2 Items - $9.95 3 Items - $10.45 Works or Vegetarian - $10.95 Extra Cheese - $1.45
 
 ### Medium Cheese - 14" $10.95
 
-1 Item - $11.952 Items - $12.953 Items - $13.95Works or Vegetarian - $14.95Extra Cheese - $1.75
+1 Item - $11.95 2 Items - $12.95 3 Items - $13.95 Works or Vegetarian - $14.95 Extra Cheese - $1.75
 
 ### Large Cheese - 16" $11.95
 
-1 Item - $12.952 Items - $13.953 Items - $14.95Works or Vegetarian - $16.95Extra Cheese - $2.00
+1 Item - $12.95 2 Items - $13.95 3 Items - $14.95 Works or Vegetarian - $16.95 Extra Cheese - $2.00
 
 (The Works - Pepperoni, Italian Sausage, Green Peppers, Onions, Olives & Mushrooms (Anchovies on Request) *** Vegetarian - Onions, Green Peppers, Olives, Mushrooms & Tomatoes)
 
@@ -663,11 +663,11 @@ Thick Crust 16x16 Pan Pizza
 
 ### Half Sicilian - Cheese $8.95
 
-1 Item - $9.952 Items - $10.953 Items - $11.95Works or Vegetarian - $12.95Extra Cheese - $1.50
+1 Item - $9.95 2 Items - $10.95 3 Items - $11.95 Works or Vegetarian - $12.95 Extra Cheese - $1.50
 
 ### Whole Sicilian - Cheese $15.95
 
-1 Item - $16.952 Items - $17.953 Items - $18.95Works or Vegetarian - $19.95Extra Cheese - $2.95
+1 Item - $16.95 2 Items - $17.95 3 Items - $18.95 Works or Vegetarian - $19.95 Extra Cheese - $2.95
 
 (The Works - Pepperoni, Italian Sausage, Green Peppers, Onions, Olives & Mushrooms (Anchovies on Request) *** Vegetarian - Onions, Green Peppers, Olives, Mushrooms & Tomatoes)
 
@@ -679,41 +679,41 @@ Hand Tossed
 
 Pesto Sauce, Chicken, Sun-Dried Tomatoes, Eggplant & Mozzarella Cheese.
 
-Mini - 10" - $9.95Small - 12" - $11.95Medium - 14" - $13.95Large - 16" - $15.95
+Mini - 10" - $9.95 Small - 12" - $11.95 Medium - 14" - $13.95 Large - 16" - $15.95
 
-### VegetarianAlla Carlucci
+### Alla Carlucci
 
-Garlic Butter, Fresh Tomatoes in Juice, Fresh Mushrooms, Sun-Dried Tomatoes, Diced Parmigiana Cheese & Fresh Basil.
+(Vegetarian) Garlic Butter, Fresh Tomatoes in Juice, Fresh Mushrooms, Sun-Dried Tomatoes, Diced Parmigiana Cheese & Fresh Basil.
 
-Mini - 10" - $9.95Small - 12" - $11.95Medium - 14" - $13.95Large - 16" - $15.95
+Mini - 10" - $9.95 Small - 12" - $11.95 Medium - 14" - $13.95 Large - 16" - $15.95
 
-### VegetarianMargherita
+### Margherita
 
-Fresh Tomatoes in Juice, Buffalo Mozzarella Cheese, Fresh Basil & Garlic.
+(Vegetarian) Fresh Tomatoes in Juice, Buffalo Mozzarella Cheese, Fresh Basil & Garlic.
 
-Mini - 10" - $9.95Small - 12" - $11.95Medium - 14" - $13.95Large - 16" - $15.95
+Mini - 10" - $9.95 Small - 12" - $11.95 Medium - 14" - $13.95 Large - 16" - $15.95
 
 ### Chicken Alfredo
 
 Alfredo Sauce, Chicken & Shredded Mozzarella Cheese
 
-Mini - 10" - $9.95Small - 12" - $11.95Medium - 14" - $13.95Large - 16" - $15.95
+Mini - 10" - $9.95 Small - 12" - $11.95 Medium - 14" - $13.95 Large - 16" - $15.95
 
 ### Barbecue Chicken
 
 Barbecue Sauce, Mozzarella Cheese, Chicken & Red Onions
 
-Mini - 10" - $9.95Small - 12" - $11.95Medium - 14" - $13.95Large - 16" - $15.95
+Mini - 10" - $9.95 Small - 12" - $11.95 Medium - 14" - $13.95 Large - 16" - $15.95
 
-### VegetarianFour Cheese
+### Four Cheese
 
-Garlic Butter, Buffalo Mozzarella, Mozzarella, Ricotta And Romano Cheeses
+(Vegetarian) Garlic Butter, Buffalo Mozzarella, Mozzarella, Ricotta And Romano Cheeses
 
-Mini - 10" - $9.95Small - 12" - $11.95Medium - 14" - $13.95Large - 16" - $15.95
+Mini - 10" - $9.95 Small - 12" - $11.95 Medium - 14" - $13.95 Large - 16" - $15.95
 
-### VegetarianCarlo's Special $14.95
+### Carlo's Special $14.95
 
-A 16" X 16" Ultra Thin Pizza Prepared With Fresh Tomatoes, Olive Oil, Basil, Garlic, And Romano Cheese
+(Vegetarian) A 16" X 16" Ultra Thin Pizza Prepared With Fresh Tomatoes, Olive Oil, Basil, Garlic, And Romano Cheese
 
 
 [1]: http://vignette2.wikia.nocookie.net/peppinos-italian-family-restaurants/images/4/4c/Shrimp_Cocktail.jpg/revision/latest/scale-to-width-down/120?cb=20150725053430
