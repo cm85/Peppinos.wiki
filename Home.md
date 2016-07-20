@@ -3,5 +3,5 @@
 ### Peppino's Menus
 
 [Main Menu](https://github.com/cm85/Peppinos/wiki/Peppino's-Main-Menu)
-[Lunch Menu]()
+[Lunch Menu](https://github.com/cm85/Peppinos/wiki/Peppino's-Lunch-Menu)
 [Catering Menu]()
