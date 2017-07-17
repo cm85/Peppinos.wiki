@@ -614,7 +614,7 @@ Pepperoni, Ham, Salami, Sauteed Green Peppers, Onions, American Cheese, And Mozz
 
 (Vegetarian) Mozzarella Cheese, Romano Cheese, Spinach, And Eggplant Rolled in Fresh Dough - Served with Marinara Sauce
 
-1/2 Order (2 Rolls) - $7.45 | Full Order (4 Rolls) - $13.45
+Half Order (2 Rolls) - $7.45 <br> Full Order (4 Rolls) - $13.45
 
 ![Stromboli Lina Rolls][30] Mixed Platter Of Stromboli And Lina Served With Meat or Marinara Sauce
 
@@ -626,7 +626,7 @@ Pepperoni And Mozzarella Cheese Rolled In Fresh Dough - Served with Meat Sauce
 
 Sausage And Mozzarella Cheese Rolled In Fresh Dough - Served with Meat Sauce
 
-1/2 Order (1 Piece) - $6.45 | Full Order (2 Pieces) - $11.45
+Half Order (1 Piece) - $6.45 <br> Full Order (2 Pieces) - $11.45
 
 ### Spinach Bread - $9.45
 
@@ -640,11 +640,11 @@ _Fresh Dough Stuffed with Three Types of Cheese & one of the Toppings listed bel
 
 ![Calzoni][31] Please Choose One Topping (Additional Charge For Each Additional Topping)
 
-Small - $12.45 | Medium - $14.45 | Large - $17.45
+Small - $12.45 <br> Medium - $14.45 <br> Large - $17.45
 
 ### Each Additional Topping
 
-Small - $1.95 | Medium - $2.25 | Large - $2.45
+Small - $1.95 <br> Medium - $2.25 <br> Large - $2.45
 
 **Calzoni & Pizza Toppings**: Green Peppers | Eggplant | Ham | Mushrooms | Canadian Bacon | Pepperoni | Onions | Spinach | Anchovies | Italian Sausage | Jalapenos | Salami | Pineapple | Pineapple | Fresh Garlic | Olives | Homestyle Meatball | Tomatoes | Fresh Basil
 
@@ -654,31 +654,31 @@ _Thin Round Hand Tossed Pizza (Mini 10 Inch | Small 12 Inch | Medium 14 Inch | L
 
 ### Mini Cheese (10 Inch) - $8.95
 
-1 Item - $9.45 | 2 Items - $9.95 | 3 Items - $10.45 | Works or Vegetarian - $10.95 | Extra Cheese - $1.95
+1 Item - $9.45 <br> 2 Items - $9.95 <br> 3 Items - $10.45 <br> Works or Vegetarian - $10.95 <br> Extra Cheese - $1.95
 
 ### Small Cheese (12 Inch) - $11.45
 
-1 Item - $11.95 | 2 Items - $12.45 | 3 Items - $12.95 | Works or Vegetarian - $13.45 | Extra Cheese - $2.25
+1 Item - $11.95 <br> 2 Items - $12.45 <br> 3 Items - $12.95 <br> Works or Vegetarian - $13.45 <br> Extra Cheese - $2.25
 
 ### Medium Cheese (14 Inch) - $13.45
 
-1 Item - $14.45 | 2 Items - $15.45 | 3 Items - $16.45 | Works or Vegetarian - $17.45 | Extra Cheese - $2.75
+1 Item - $14.45 <br> 2 Items - $15.45 <br> 3 Items - $16.45 <br> Works or Vegetarian - $17.45 <br> Extra Cheese - $2.75
 
 ### Large Cheese (16 Inch) - $14.45
 
-1 Item - $15.45 | 2 Items - $16.45 | 3 Items - $17.45 | Works or Vegetarian - $19.45 | Extra Cheese - $2.95
+1 Item - $15.45 <br> 2 Items - $16.45 <br> 3 Items - $17.45 <br> Works or Vegetarian - $19.45 <br> Extra Cheese - $2.95
 
 ### Works  
 
 ![Works Neapolitana Pizza][32] Pepperoni, Italian Sausage, Green Peppers, Onions, Olives & Mushrooms (Anchovies on Request - Extra Charge)
 
-Mini (10") - $10.95 | Small (12") - $13.45 | Medium (14") - $17.45 | Large (16") - $19.45
+Mini (10") - $10.95 <br> Small (12") - $13.45 <br> Medium (14") - $17.45 <br> Large (16") - $19.45
 
 ### Vegetarian
 
 Onions, Green Peppers, Olives, Mushrooms & Tomatoes
 
-Mini (10") - $10.95 | Small (12") - $13.45 | Medium (14") - $17.45 | Large (16") - $19.45
+Mini (10") - $10.95 <br> Small (12") - $13.45 <br> Medium (14") - $17.45 <br> Large (16") - $19.45
 
 # Pizza Siciliana
 
@@ -686,23 +686,23 @@ _Thick Crust 16x16 Pan Pizza_
 
 ### Half Sicilian - Cheese $12.45
 
-1 Item - $13.45 | 2 Items - $14.45 | 3 Items - $15.45 | Works or Vegetarian - $16.45 | Extra Cheese - $2.95
+1 Item - $13.45 <br> 2 Items - $14.45 <br> 3 Items - $15.45 <br> Works or Vegetarian - $16.45 <br> Extra Cheese - $2.95
 
 ### Whole Sicilian - Cheese $19.45
 
-1 Item - $20.45 | 2 Items - $21.45 | 3 Items - $22.45 | Works or Vegetarian - $23.45 | Extra Cheese - $4.45
+1 Item - $20.45 <br> 2 Items - $21.45 <br> 3 Items - $22.45 <br> Works or Vegetarian - $23.45 <br> Extra Cheese - $4.45
 
 ### Works Sicilian 
 
 ![Sicilian Works][33] Pepperoni, Italian Sausage, Green Peppers, Onions, Olives & Mushrooms (Anchovies on Request)
 
-Half $16.45 | Full $23.45
+Half $16.45 <br> Full $23.45
 
 ### Vegetarian Sicilian 
 
 Onions, Green Peppers, Olives, Mushrooms & Tomatoes
 
-Half $16.45 | Full $23.45
+Half $16.45 <br> Full $23.45
 
 # Antonetta's Gourmet Pizzas
 
@@ -712,37 +712,37 @@ _Specialty Hand Tossed Gourmet Pizzas_
 
 Pesto Sauce, Chicken, Sun-Dried Tomatoes, Eggplant & Mozzarella Cheese.
 
-Mini (10") - $13.45 | Small (12") - $15.45 | Medium (14") - $17.45 | Large (16") - $19.45
+Mini (10") - $13.45 <br> Small (12") - $15.45 <br> Medium (14") - $17.45 <br> Large (16") - $19.45
 
 ### Alla Carlucci
 
 (Vegetarian) Garlic Butter, Fresh Tomatoes in Juice, Fresh Mushrooms, Sun-Dried Tomatoes, Diced Parmigiana Cheese & Fresh Basil.
 
-Mini (10") - $13.45 | Small (12") - $15.45 | Medium (14") - $17.45 | Large (16") - $19.45
+Mini (10") - $13.45 <br> Small (12") - $15.45 <br> Medium (14") - $17.45 <br> Large (16") - $19.45
 
 ### Margherita
 
 ![Margherita Gourmet Pizza][34] (Vegetarian) Fresh Tomatoes in Juice, Buffalo Mozzarella Cheese, Fresh Basil & Garlic.
 
-Mini (10") - $13.45 | Small (12") - $15.45 | Medium (14") - $17.45 | Large (16") - $19.45
+Mini (10") - $13.45 <br> Small (12") - $15.45 <br> Medium (14") - $17.45 <br> Large (16") - $19.45
 
 ### Chicken Alfredo
 
 Alfredo Sauce, Chicken & Shredded Mozzarella Cheese
 
-Mini (10") - $13.45 | Small (12") - $15.45 | Medium (14") - $17.45 | Large (16") - $19.45
+Mini (10") - $13.45 <br> Small (12") - $15.45 <br> Medium (14") - $17.45 <br> Large (16") - $19.45
 
 ### Barbecue Chicken
 
 Barbecue Sauce, Mozzarella Cheese, Chicken & Red Onions
 
-Mini (10") - $13.45 | Small (12") - $15.45 | Medium (14") - $17.45 | Large (16") - $19.45
+Mini (10") - $13.45 <br> Small (12") - $15.45 <br> Medium (14") - $17.45 <br> Large (16") - $19.45
 
 ### Four Cheese
 
 (Vegetarian) Garlic Butter, Buffalo Mozzarella, Mozzarella, Ricotta And Romano Cheeses
 
-Mini (10") - $13.45 | Small (12") - $15.45 | Medium (14") - $17.45 | Large (16") - $19.45
+Mini (10") - $13.45 <br> Small (12") - $15.45 <br> Medium (14") - $17.45 <br> Large (16") - $19.45
 
 ### Carlo's Special - $18.95
 
