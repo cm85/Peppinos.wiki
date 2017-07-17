@@ -113,7 +113,6 @@ Fresh Roasted Salmon topped with Oreganato Seasoned Bread Crumbs On A Bed Of Fre
 
 (Gluten Free) grilled tilapia on a bed of mixed greens with asparagus, sun-dried tomatoes, buffalo mozzarella cheese, roasted bell peppers and olives
 
-
 # Side Orders
 
 ### Two Meatballs - $5.95
@@ -745,13 +744,13 @@ Mini (10") - $13.45 | Small (12") - $15.45 | Medium (14") - $17.45 | Large (16")
 
 Mini (10") - $13.45 | Small (12") - $15.45 | Medium (14") - $17.45 | Large (16") - $19.45
 
-### Carlo's Special - $17.95
+### Carlo's Special - $18.45
 
 ![Carlo's Special Pizza][35] (Vegetarian) A 16" X 16" Ultra Thin Pizza Prepared With Fresh Tomatoes, Olive Oil, Basil, Garlic, And Romano Cheese
 
 ### Joey's Special - $18.95
 
-![Carlo's Special Pizza][35] (Vegetarian) 1 16" x 16" ultra thin pizza prepared with a light amount of sauce & a light amount of mozzarella cheese.
+(Vegetarian) 1 16" x 16" ultra thin pizza prepared with a light amount of sauce & a light amount of mozzarella cheese.
 
 **Add traditional pizza toppings**: $1.00 each
 
@@ -759,15 +758,18 @@ Mini (10") - $13.45 | Small (12") - $15.45 | Medium (14") - $17.45 | Large (16")
 
 ### Two Meatballs - $5.95
 
-(Meatballs Contain Breadcrumbs and Cheese)
+Served with Meat Sauce or Marinara Sauce
+<br>(Meatballs Contain Breadcrumbs and Cheese)
 
 ### Two Sausages - $5.95
 
-(Sausage Contain Cheese)
+Served with Meat Sauce or Marinara Sauce
+<br>(Sausage Contain Cheese)
 
 ### One Meatball And One Sausage - $5.95
 
-(Meatballs Contain Breadcrumbs and Cheese. Sausage Contain Cheese)
+Served with Meat Sauce or Marinara Sauce
+<br>(Meatballs Contain Breadcrumbs and Cheese | Sausage Contain Cheese)
 
 ### Meat Or Marinara Sauce - $2.95
 
@@ -775,23 +777,23 @@ Our Famous Traditional Meat or Marinara Sauce
 
 ### Fra Diavolo Sauce - $4.95
 
-Spicy Marinara Sauce
+(Vegetarian) Spicy Marinara Sauce
 
 ### Alfredo Sauce - $4.95
 
-Your Choice of Pasta with Our Famous Traditional Meat or Marinara Sauce
+(Vegetarian) Cream, Butter & Romano Cheese Sauce
 
 ### Garlic Bread - $3.95
 
-Warm Garlic Covered Italian Rolls
+(Vegetarian) Warm Garlic Covered Italian Rolls
 
 ### Basket Of French Fries - $3.95
 
-Fries Served With Catchup
+(Vegetarian) Fries Served With Catchup
 
 ### Steamed Vegetables - $5.95
 
-Steamed Broccoli, Cauliflower, Squash, Zucchini and Carrots
+(Gluten Free)(Vegetarian) Steamed Broccoli, Cauliflower, Squash, Zucchini and Carrots
 
 # Beverages - Cold Drinks
 
@@ -831,18 +833,21 @@ Steamed Broccoli, Cauliflower, Squash, Zucchini and Carrots
 
 ### Fiji
 
-Liter   -    $5.95  |
-1/2 Liter -  $3.25 
+![Fiji Water][37]
+Full Liter -  $5.95  <br>
+Half Liter -  $3.25 
 
 ### San Pelligrino
 
-Liter    -   $5.95  |
-1/2 Liter -  $3.25 
+![San Pelligrino Water][38]
+Full Liter -  $5.95  <br>
+Half Liter -  $3.25 
 
 ### Panna
 
-Liter    -   $5.95  |
-1/2 Liter -  $3.25 
+![Panna Water][39]
+Full Liter -  $5.95  <br>
+Half Liter -  $3.25 
 
 [© Peppino's Inc.][36]
 
@@ -883,4 +888,6 @@ Liter    -   $5.95  |
 [34]: http://vignette2.wikia.nocookie.net/peppinos-italian-family-restaurants/images/3/33/Margarita_Gourmet_Pizza.jpg/revision/latest/scale-to-width-down/150?cb=20150726232419
 [35]: http://vignette1.wikia.nocookie.net/peppinos-italian-family-restaurants/images/d/d4/Carlo%27s_Special_Pizza.jpg/revision/latest/scale-to-width-down/160?cb=20150726232505
 [36]: http://www.peppinosonline.com
-  
+[37]: https://vignette4.wikia.nocookie.net/peppinos-italian-family-restaurants/images/c/c1/Fiji.png/revision/latest/scale-to-width-down/64?cb=20170717082053
+[38]: https://vignette4.wikia.nocookie.net/peppinos-italian-family-restaurants/images/6/6d/San_Pellegrino.png/revision/latest/scale-to-width-down/46?cb=20170717084914
+[39]: https://vignette4.wikia.nocookie.net/peppinos-italian-family-restaurants/images/b/b8/Panna.png/revision/latest/scale-to-width-down/57?cb=20170717082629
