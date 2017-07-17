@@ -837,9 +837,9 @@ Our Famous Traditional Meat or Marinara Sauce
 Full Liter -  $5.95  <br>
 Half Liter -  $3.25 
 
-### San Pelligrino
+### San Pellegrino
 
-![San Pelligrino Water][38]
+![San Pellegrino Water][38]
 Full Liter -  $5.95  <br>
 Half Liter -  $3.25 
 
