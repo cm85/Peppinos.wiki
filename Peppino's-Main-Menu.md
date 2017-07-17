@@ -837,19 +837,19 @@ Your Choice of Pasta Served With Meat or Marinara Sauce
 
 ### Fiji
 
-![Fiji Water][37]
+![Fiji Water][37] <br>
 Full Liter -  $5.95  <br>
 Half Liter -  $3.25 
 
 ### San Pellegrino
 
-![San Pellegrino Water][38]
+![San Pellegrino Water][38] <br>
 Full Liter -  $5.95  <br>
 Half Liter -  $3.25 
 
 ### Panna
 
-![Panna Water][39]
+![Panna Water][39] <br>
 Full Liter -  $5.95  <br>
 Half Liter -  $3.25 
 
