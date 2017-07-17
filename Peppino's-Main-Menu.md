@@ -744,7 +744,7 @@ Mini (10") - $13.45 | Small (12") - $15.45 | Medium (14") - $17.45 | Large (16")
 
 Mini (10") - $13.45 | Small (12") - $15.45 | Medium (14") - $17.45 | Large (16") - $19.45
 
-### Carlo's Special - $18.45
+### Carlo's Special - $18.95
 
 ![Carlo's Special Pizza][35] (Vegetarian) A 16" X 16" Ultra Thin Pizza Prepared With Fresh Tomatoes, Olive Oil, Basil, Garlic, And Romano Cheese
 
