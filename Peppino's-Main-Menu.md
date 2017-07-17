@@ -775,6 +775,10 @@ Served with Meat Sauce or Marinara Sauce
 
 Our Famous Traditional Meat or Marinara Sauce
 
+### Side Pasta With Meat Or Marinara Sauce - $3.95
+
+Your Choice of Pasta Served With Meat or Marinara Sauce
+
 ### Fra Diavolo Sauce - $4.95
 
 (Vegetarian) Spicy Marinara Sauce
