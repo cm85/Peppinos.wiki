@@ -750,7 +750,7 @@ Mini (10") - $13.45 | Small (12") - $15.45 | Medium (14") - $17.45 | Large (16")
 
 ### Joey's Special - $18.95
 
-(Vegetarian) 1 16" x 16" ultra thin pizza prepared with a light amount of sauce & a light amount of mozzarella cheese.
+(Vegetarian) A 16" x 16" ultra thin pizza prepared with a light amount of sauce & a light amount of mozzarella cheese.
 
 **Add traditional pizza toppings**: $1.00 each
 
@@ -887,7 +887,7 @@ Half Liter -  $3.25
 [33]: http://vignette4.wikia.nocookie.net/peppinos-italian-family-restaurants/images/b/b3/Sicilian_Works.jpg/revision/latest/scale-to-width-down/150?cb=20150726232245
 [34]: http://vignette2.wikia.nocookie.net/peppinos-italian-family-restaurants/images/3/33/Margarita_Gourmet_Pizza.jpg/revision/latest/scale-to-width-down/150?cb=20150726232419
 [35]: http://vignette1.wikia.nocookie.net/peppinos-italian-family-restaurants/images/d/d4/Carlo%27s_Special_Pizza.jpg/revision/latest/scale-to-width-down/160?cb=20150726232505
-[36]: http://www.peppinosonline.com
+[36]: https://www.peppinosonline.com
 [37]: https://vignette4.wikia.nocookie.net/peppinos-italian-family-restaurants/images/c/c1/Fiji.png/revision/latest/scale-to-width-down/64?cb=20170717082053
 [38]: https://vignette4.wikia.nocookie.net/peppinos-italian-family-restaurants/images/6/6d/San_Pellegrino.png/revision/latest/scale-to-width-down/46?cb=20170717084914
 [39]: https://vignette4.wikia.nocookie.net/peppinos-italian-family-restaurants/images/b/b8/Panna.png/revision/latest/scale-to-width-down/57?cb=20170717082629
